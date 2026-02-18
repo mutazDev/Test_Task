@@ -1,0 +1,38 @@
+[
+  {
+    "id": "user-001",
+    "name": "Alice Viewer",
+    "email": "alice@example.com",
+    "role": "viewer"
+  },
+  {
+    "id": "user-002",
+    "name": "Bob Marketer",
+    "email": "bob@example.com",
+    "role": "marketer"
+  },
+  {
+    "id": "user-003",
+    "name": "Charlie Admin",
+    "email": "charlie@example.com",
+    "role": "admin"
+  },
+  {
+    "id": "user-004",
+    "name": "Diana Superadmin",
+    "email": "diana@example.com",
+    "role": "superadmin"
+  },
+  {
+    "id": "user-005",
+    "name": "Eve Viewer 2",
+    "email": "eve@example.com",
+    "role": "viewer"
+  },
+  {
+    "id": "user-006",
+    "name": "Frank Marketer 2",
+    "email": "frank@example.com",
+    "role": "marketer"
+  }
+]
